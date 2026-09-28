@@ -1,0 +1,43 @@
+{
+  "name": "hubspot",
+  "version": "0.1.0",
+  "description": "Contacts, companies and deals in your notebook. Meeting updates back to HubSpot.",
+  "type": "module",
+  "private": true,
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Skywrite",
+    "email": "jprichardson@gmail.com",
+    "url": "https://github.com/skywrite"
+  },
+  "sky": {
+    "manifest": 1,
+    "name": "HubSpot",
+    "categories": [
+      "CRM"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skywrite/extensions.git",
+    "directory": "skywrite/hubspot"
+  },
+  "dependencies": {
+    "zod": "4.3.5"
+  },
+  "peerDependencies": {
+    "@skywrite/commands": "*",
+    "@skywrite/core": "*"
+  },
+  "peerDependenciesMeta": {
+    "@skywrite/commands": {
+      "optional": true
+    },
+    "@skywrite/core": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "bun-types": "1.4.0"
+  }
+}
