@@ -1,0 +1,43 @@
+{
+  "name": "strong",
+  "version": "0.1.0",
+  "description": "Bring Strong workout history into Sky and write daily lifting recaps.",
+  "type": "module",
+  "private": true,
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Skywrite",
+    "email": "skywrite@users.noreply.github.com",
+    "url": "https://github.com/skywrite"
+  },
+  "sky": {
+    "manifest": 1,
+    "name": "Strong",
+    "categories": [
+      "Utilities"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skywrite/extensions.git",
+    "directory": "extensions/skywrite/strong"
+  },
+  "peerDependencies": {
+    "@skywrite/commands": "*",
+    "@skywrite/core": "*"
+  },
+  "peerDependenciesMeta": {
+    "@skywrite/commands": {
+      "optional": true
+    },
+    "@skywrite/core": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "bun-types": "1.4.5"
+  },
+  "dependencies": {
+    "csv-parse": "7.0.3"
+  }
+}
